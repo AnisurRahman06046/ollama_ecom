@@ -1,0 +1,306 @@
+2025-09-23 21:22:09 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=19.67s, method=HTTP
+2025-09-23 21:23:18 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=llama3:latest, duration=69.49s, method=CLI
+2025-09-23 21:29:36 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=24.43s, method=HTTP
+2025-09-23 21:30:34 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=llama3:latest, duration=57.52s, method=CLI
+2025-09-23 21:30:34 - ollama_ecom.performance - INFO - query_processor.py:86 - Query processed: duration=82.04s, results=10, method=llm
+2025-09-23 21:34:20 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=7.17s, method=HTTP
+2025-09-23 21:35:36 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=llama3:latest, duration=75.44s, method=CLI
+2025-09-23 21:35:36 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=82.69s, results=0, method=llm
+2025-09-23 21:36:57 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=14.10s, method=HTTP
+2025-09-23 21:38:03 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=llama3:latest, duration=65.97s, method=CLI
+2025-09-23 21:38:03 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=80.16s, results=0, method=llm
+2025-09-23 21:45:53 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=22.06s, method=HTTP
+2025-09-23 21:46:20 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=26.55s, method=HTTP
+2025-09-23 21:46:20 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=48.70s, results=0, method=llm
+2025-09-23 21:47:05 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=13.07s, method=HTTP
+2025-09-23 21:47:35 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=29.70s, method=HTTP
+2025-09-23 21:47:35 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=42.85s, results=0, method=llm
+2025-09-23 21:48:21 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=13.56s, method=HTTP
+2025-09-23 21:48:44 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=22.70s, method=HTTP
+2025-09-23 21:49:00 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=15.48s, method=HTTP
+2025-09-23 21:49:00 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=51.83s, results=10, method=llm
+2025-09-23 21:57:10 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=5.74s, method=HTTP
+2025-09-23 21:57:24 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.30s, method=HTTP
+2025-09-23 21:57:24 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=20.12s, results=0, method=llm
+2025-09-23 21:58:47 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.83s, method=HTTP
+2025-09-23 21:59:00 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=12.83s, method=HTTP
+2025-09-23 22:00:01 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.94s, method=HTTP
+2025-09-23 22:00:16 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.65s, method=HTTP
+2025-09-23 22:00:16 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=17.68s, results=1, method=llm
+2025-09-23 22:04:56 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=5.22s, method=HTTP
+2025-09-23 22:05:09 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=13.58s, method=HTTP
+2025-09-23 22:05:10 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=18.89s, results=1, method=llm
+2025-09-23 22:05:46 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=4.92s, method=HTTP
+2025-09-23 22:06:06 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=20.13s, method=HTTP
+2025-09-23 22:07:49 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.79s, method=HTTP
+2025-09-23 22:08:05 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=15.70s, method=HTTP
+2025-09-23 22:08:18 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=13.19s, method=HTTP
+2025-09-23 22:08:18 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=31.76s, results=0, method=llm
+2025-09-23 22:10:01 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=5.75s, method=HTTP
+2025-09-23 22:10:13 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=11.82s, method=HTTP
+2025-09-23 22:10:13 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=17.66s, results=1, method=llm
+2025-09-23 22:10:42 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=4.65s, method=HTTP
+2025-09-23 22:11:00 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=17.97s, method=HTTP
+2025-09-23 22:11:00 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=23.01s, results=0, method=llm
+2025-09-23 22:11:34 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=4.63s, method=HTTP
+2025-09-23 22:11:53 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=19.09s, method=HTTP
+2025-09-23 22:12:00 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=7.15s, method=HTTP
+2025-09-23 22:12:00 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=30.97s, results=0, method=llm
+2025-09-23 22:12:37 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=4.62s, method=HTTP
+2025-09-23 22:12:52 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=15.13s, method=HTTP
+2025-09-23 22:12:52 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=19.83s, results=0, method=llm
+2025-09-23 22:13:12 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=5.11s, method=HTTP
+2025-09-23 22:13:27 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.36s, method=HTTP
+2025-09-23 22:13:27 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=19.56s, results=1, method=llm
+2025-09-23 22:13:51 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.76s, method=HTTP
+2025-09-23 22:14:08 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=17.53s, method=HTTP
+2025-09-23 22:14:11 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=3.00s, method=HTTP
+2025-09-23 22:14:30 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=18.70s, method=HTTP
+2025-09-23 22:14:30 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=21.78s, results=0, method=llm
+2025-09-23 22:14:45 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.91s, method=HTTP
+2025-09-23 22:15:00 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.52s, method=HTTP
+2025-09-23 22:15:00 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=17.52s, results=0, method=llm
+2025-09-23 22:15:52 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.71s, method=HTTP
+2025-09-23 22:16:07 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=15.46s, method=HTTP
+2025-09-23 22:16:08 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=18.26s, results=1, method=llm
+2025-09-23 22:16:59 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=4.51s, method=HTTP
+2025-09-23 22:17:13 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.28s, method=HTTP
+2025-09-23 22:17:30 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=17.03s, method=HTTP
+2025-09-23 22:17:30 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=36.20s, results=10, method=llm
+2025-09-23 22:18:00 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.77s, method=HTTP
+2025-09-23 22:18:16 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=16.12s, method=HTTP
+2025-09-23 22:18:21 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=4.34s, method=HTTP
+2025-09-23 22:18:21 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=23.32s, results=1, method=llm
+2025-09-23 22:20:41 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.96s, method=HTTP
+2025-09-23 22:20:50 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=9.48s, method=HTTP
+2025-09-23 22:20:50 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=12.82s, results=0, method=llm
+2025-09-23 22:22:04 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.79s, method=HTTP
+2025-09-23 22:22:18 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=13.90s, method=HTTP
+2025-09-23 22:22:18 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=16.78s, results=0, method=llm
+2025-09-23 22:22:33 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=3.00s, method=HTTP
+2025-09-23 22:22:47 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.36s, method=HTTP
+2025-09-23 22:34:22 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=5.55s, method=HTTP
+2025-09-23 22:34:31 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=8.66s, method=HTTP
+2025-09-23 22:35:01 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=codeqwen:7b, duration=29.53s, method=HTTP
+2025-09-23 22:35:01 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=43.83s, results=1, method=llm
+2025-09-23 22:35:35 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.90s, method=HTTP
+2025-09-23 22:35:44 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=8.83s, method=HTTP
+2025-09-23 22:35:44 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=11.82s, results=0, method=llm
+2025-09-23 22:36:00 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.87s, method=HTTP
+2025-09-23 22:36:11 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=10.68s, method=HTTP
+2025-09-23 22:36:14 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=2.74s, method=HTTP
+2025-09-23 22:36:24 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=10.29s, method=HTTP
+2025-09-23 22:38:54 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=3.34s, method=HTTP
+2025-09-23 22:39:02 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=8.72s, method=HTTP
+2025-09-23 22:39:02 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=12.16s, results=1, method=llm
+2025-09-23 22:39:34 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=3.34s, method=HTTP
+2025-09-23 22:39:48 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.03s, method=HTTP
+2025-09-23 22:39:48 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=17.47s, results=0, method=llm
+2025-09-23 22:46:44 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=24.29s, method=HTTP
+2025-09-23 22:46:57 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=13.24s, method=HTTP
+2025-09-23 22:46:57 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=37.62s, results=5, method=llm
+2025-09-23 22:48:01 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=17.79s, method=HTTP
+2025-09-23 22:48:11 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=9.84s, method=HTTP
+2025-09-23 22:48:11 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=27.71s, results=1, method=llm
+2025-09-23 22:48:30 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=19.32s, method=HTTP
+2025-09-23 22:48:41 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=10.70s, method=HTTP
+2025-09-23 22:48:41 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=30.10s, results=1, method=llm
+2025-09-23 23:25:07 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=8.54s, method=HTTP
+2025-09-23 23:25:20 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=13.05s, method=HTTP
+2025-09-23 23:25:20 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=21.68s, results=5, method=llm
+2025-09-23 23:26:26 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=11.68s, method=HTTP
+2025-09-23 23:26:36 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=10.10s, method=HTTP
+2025-09-23 23:26:36 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=21.87s, results=1, method=llm
+2025-09-23 23:27:24 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=17.57s, method=HTTP
+2025-09-23 23:27:37 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=12.67s, method=HTTP
+2025-09-23 23:27:53 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=15.94s, method=HTTP
+2025-09-23 23:27:53 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=46.27s, results=0, method=llm
+2025-09-23 23:28:25 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=7.47s, method=HTTP
+2025-09-23 23:28:46 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=20.45s, method=HTTP
+2025-09-23 23:28:46 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=28.00s, results=0, method=llm
+2025-09-23 23:29:15 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=7.37s, method=HTTP
+2025-09-23 23:29:35 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=20.56s, method=HTTP
+2025-09-23 23:30:52 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=codeqwen:7b, duration=76.22s, method=CLI
+2025-09-23 23:31:18 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=26.17s, method=HTTP
+2025-09-23 23:31:18 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=130.39s, results=10, method=llm
+2025-09-23 23:31:58 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=28.12s, method=HTTP
+2025-09-23 23:32:13 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=15.24s, method=HTTP
+2025-09-23 23:32:14 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=43.51s, results=100, method=llm
+2025-09-23 23:58:39 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=23.38s, method=HTTP
+2025-09-23 23:58:51 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=12.36s, method=HTTP
+2025-09-23 23:59:45 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=codeqwen:7b, duration=53.35s, method=CLI
+2025-09-23 23:59:45 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=89.16s, results=10, method=llm
+2025-09-23 23:59:59 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.22s, method=HTTP
+2025-09-24 00:00:15 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=16.37s, method=HTTP
+2025-09-24 00:00:16 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=30.68s, results=1, method=llm
+2025-09-24 00:14:58 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=13.73s, method=HTTP
+2025-09-24 00:15:08 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=9.99s, method=HTTP
+2025-09-24 00:15:08 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=23.80s, results=0, method=llm
+2025-09-24 10:48:32 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=13.22s, method=HTTP
+2025-09-24 10:48:42 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=10.25s, method=HTTP
+2025-09-24 10:49:10 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=codeqwen:7b, duration=28.04s, method=HTTP
+2025-09-24 10:49:10 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=51.60s, results=10, method=llm
+2025-09-24 10:50:21 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=17.21s, method=HTTP
+2025-09-24 10:50:36 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=15.42s, method=HTTP
+2025-09-24 10:51:37 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=codeqwen:7b, duration=60.33s, method=CLI
+2025-09-24 10:51:51 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=14.42s, method=HTTP
+2025-09-24 10:51:51 - ollama_ecom.performance - INFO - query_processor.py:97 - Query processed: duration=107.48s, results=10, method=llm
+2025-09-24 12:16:33 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=21.63s, method=HTTP
+2025-09-24 12:16:43 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=9.86s, method=HTTP
+2025-09-24 12:16:59 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=16.02s, method=HTTP
+2025-09-24 12:16:59 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=47.60s, results=1, method=llm
+2025-09-24 12:17:13 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=13.85s, method=HTTP
+2025-09-24 12:17:28 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.97s, method=HTTP
+2025-09-24 12:17:44 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=15.81s, method=HTTP
+2025-09-24 12:17:44 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=44.72s, results=1, method=llm
+2025-09-24 12:18:01 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=17.84s, method=HTTP
+2025-09-24 12:18:14 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=12.69s, method=HTTP
+2025-09-24 12:18:43 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=28.31s, method=HTTP
+2025-09-24 12:18:43 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=58.94s, results=0, method=llm
+2025-09-24 12:24:03 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=16.90s, method=HTTP
+2025-09-24 12:24:14 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=11.39s, method=HTTP
+2025-09-24 12:24:40 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=26.02s, method=HTTP
+2025-09-24 12:24:40 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=54.42s, results=0, method=llm
+2025-09-24 12:28:14 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=20.15s, method=HTTP
+2025-09-24 12:30:16 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=qwen2.5:3b, duration=121.58s, method=CLI
+2025-09-24 12:31:33 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=codeqwen:7b, duration=77.74s, method=CLI
+2025-09-24 12:33:12 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=24.25s, method=HTTP
+2025-09-24 12:33:28 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=15.81s, method=HTTP
+2025-09-24 12:33:44 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=16.45s, method=HTTP
+2025-09-24 12:33:44 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=56.60s, results=1, method=llm
+2025-09-24 12:34:24 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=12.16s, method=HTTP
+2025-09-24 12:34:39 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.70s, method=HTTP
+2025-09-24 12:35:03 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=24.17s, method=HTTP
+2025-09-24 12:35:03 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=51.12s, results=0, method=llm
+2025-09-24 12:44:00 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=22.51s, method=HTTP
+2025-09-24 12:44:15 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=15.08s, method=HTTP
+2025-09-24 12:44:58 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=llama3:latest, duration=43.18s, method=CLI
+2025-09-24 12:44:58 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=80.86s, results=0, method=llm
+2025-09-24 12:56:29 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=23.43s, method=HTTP
+2025-09-24 12:56:43 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.14s, method=HTTP
+2025-09-24 12:56:57 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=13.24s, method=HTTP
+2025-09-24 12:56:57 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=50.90s, results=1, method=llm
+2025-09-24 12:57:15 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=18.31s, method=HTTP
+2025-09-24 12:57:29 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=14.37s, method=HTTP
+2025-09-24 12:57:48 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=18.47s, method=HTTP
+2025-09-24 12:57:48 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=51.24s, results=0, method=llm
+2025-09-24 12:58:03 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=15.05s, method=HTTP
+2025-09-24 12:58:22 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=19.50s, method=HTTP
+2025-09-24 12:58:38 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=15.80s, method=HTTP
+2025-09-24 12:58:38 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=50.43s, results=0, method=llm
+2025-09-24 12:58:56 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=18.15s, method=HTTP
+2025-09-24 12:59:12 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=15.43s, method=HTTP
+2025-09-24 12:59:37 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=24.67s, method=HTTP
+2025-09-24 12:59:37 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=58.34s, results=0, method=llm
+2025-09-24 13:00:27 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=18.21s, method=HTTP
+2025-09-24 13:00:44 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=16.87s, method=HTTP
+2025-09-24 13:01:29 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=codeqwen:7b, duration=44.85s, method=CLI
+2025-09-24 13:01:47 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=18.44s, method=HTTP
+2025-09-24 13:01:47 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=98.47s, results=1, method=llm
+2025-09-24 13:13:24 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 13:13:42 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 13:14:04 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 13:15:49 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 13:15:49 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 13:15:49 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 13:15:49 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 13:15:49 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 13:15:49 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 13:16:08 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.08s, template=True, cached=False, results=0
+2025-09-24 14:40:56 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 14:41:13 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 14:41:31 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 14:41:54 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 14:48:57 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 14:49:28 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 14:49:37 - ollama_ecom.performance - INFO - optimized_processor.py:125 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 14:50:25 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=0.09s, template=True, cached=False, results=0
+2025-09-24 14:51:12 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 14:51:22 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 14:51:30 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 14:52:32 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 14:55:12 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=29.83s, method=HTTP
+2025-09-24 14:55:12 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=73.77s, template=False, cached=False, results=0
+2025-09-24 14:58:06 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 15:00:05 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=qwen2.5:3b, duration=51.13s, method=CLI
+2025-09-24 15:00:21 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=qwen2.5:3b, duration=15.91s, method=HTTP
+2025-09-24 15:01:06 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=codeqwen:7b, duration=44.82s, method=CLI
+2025-09-24 15:01:35 - ollama_ecom.performance - INFO - ollama_client.py:99 - Ollama generation: model=llama3:latest, duration=29.66s, method=HTTP
+2025-09-24 15:01:35 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=141.60s, results=0, method=llm
+2025-09-24 15:14:32 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 15:15:47 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=0.08s, template=False, cached=False, results=0
+2025-09-24 15:17:49 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=10.17s, template=False, cached=False, results=10
+2025-09-24 15:17:49 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=10.17s, template=False, cached=False, results=10
+2025-09-24 15:19:43 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=10.17s, template=False, cached=False, results=10
+2025-09-24 15:20:52 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 15:21:29 - ollama_ecom.performance - INFO - optimized_processor.py:128 - Optimized query processed: duration=10.09s, template=False, cached=False, results=10
+2025-09-24 15:33:24 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=10.17s, template=False, cached=False, results=10
+2025-09-24 15:44:38 - ollama_ecom.performance - INFO - ollama_client.py:114 - Ollama generation: model=qwen2.5:3b, duration=60.55s, method=CLI
+2025-09-24 15:44:39 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=61.37s, template=False, cached=False, results=5
+2025-09-24 15:48:31 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=21.19s, method=HTTP
+2025-09-24 15:48:31 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=21.36s, template=False, cached=False, results=10
+2025-09-24 15:51:04 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 15:51:29 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 15:51:49 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=9.60s, method=HTTP
+2025-09-24 15:51:49 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=9.77s, template=False, cached=False, results=10
+2025-09-24 15:57:33 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=5.64s, method=HTTP
+2025-09-24 15:57:33 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=5.73s, template=False, cached=False, results=1
+2025-09-24 15:58:39 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 15:58:49 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 15:59:43 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=12.16s, method=HTTP
+2025-09-24 15:59:43 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=12.42s, template=False, cached=False, results=10
+2025-09-24 16:01:20 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=18.52s, method=HTTP
+2025-09-24 16:01:33 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=13.70s, method=HTTP
+2025-09-24 16:02:02 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=llama3:latest, duration=28.36s, method=HTTP
+2025-09-24 16:02:02 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=60.68s, results=0, method=llm
+2025-09-24 16:05:17 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=7.33s, method=HTTP
+2025-09-24 16:05:17 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=7.42s, template=False, cached=False, results=1
+2025-09-24 16:05:22 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=4.64s, method=HTTP
+2025-09-24 16:05:22 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=4.73s, template=False, cached=False, results=5
+2025-09-24 16:05:22 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.09s, template=True, cached=False, results=10
+2025-09-24 16:05:23 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.09s, template=True, cached=False, results=1
+2025-09-24 16:05:30 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=7.66s, method=HTTP
+2025-09-24 16:05:39 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=9.07s, method=HTTP
+2025-09-24 16:05:55 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=15.77s, method=HTTP
+2025-09-24 16:06:03 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=6.81s, method=HTTP
+2025-09-24 16:06:09 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=6.05s, method=HTTP
+2025-09-24 16:06:16 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=6.60s, method=HTTP
+2025-09-24 16:06:39 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=11.84s, method=HTTP
+2025-09-24 16:06:57 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=5.44s, method=HTTP
+2025-09-24 16:19:42 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=19.99s, method=HTTP
+2025-09-24 16:19:55 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=13.70s, method=HTTP
+2025-09-24 16:20:24 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=llama3:latest, duration=28.87s, method=HTTP
+2025-09-24 16:20:24 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=62.65s, results=0, method=llm
+2025-09-24 16:20:45 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=23.46s, method=HTTP
+2025-09-24 16:21:03 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=17.55s, method=HTTP
+2025-09-24 16:21:32 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=llama3:latest, duration=28.65s, method=HTTP
+2025-09-24 16:21:32 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=69.73s, results=0, method=llm
+2025-09-24 16:21:41 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=18.72s, method=HTTP
+2025-09-24 16:21:56 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=15.65s, method=HTTP
+2025-09-24 16:22:37 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=codeqwen:7b, duration=40.64s, method=HTTP
+2025-09-24 16:23:03 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=llama3:latest, duration=26.15s, method=HTTP
+2025-09-24 16:23:03 - ollama_ecom.performance - INFO - query_processor.py:102 - Query processed: duration=101.24s, results=0, method=llm
+2025-09-24 16:23:35 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.08s, template=True, cached=False, results=1
+2025-09-24 16:41:50 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=7.94s, method=HTTP
+2025-09-24 16:41:50 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=8.02s, template=False, cached=False, results=0
+2025-09-24 16:51:50 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.08s, template=True, cached=False, results=1
+2025-09-24 16:51:59 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.08s, template=True, cached=False, results=1
+2025-09-24 16:52:07 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.08s, template=True, cached=False, results=1
+2025-09-24 16:52:29 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=qwen2.5:3b, duration=8.63s, method=HTTP
+2025-09-24 16:52:29 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=8.78s, template=False, cached=False, results=10
+2025-09-24 17:09:57 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.08s, template=True, cached=False, results=1
+2025-09-24 17:10:17 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=mistral:7b-instruct, duration=19.72s, method=HTTP
+2025-09-24 17:10:17 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=19.81s, template=False, cached=False, results=1
+2025-09-24 17:10:17 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.08s, template=True, cached=False, results=1
+2025-09-24 17:11:08 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.08s, template=True, cached=False, results=1
+2025-09-24 17:11:19 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.08s, template=True, cached=False, results=1
+2025-09-24 17:12:45 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=mistral:7b-instruct, duration=50.45s, method=HTTP
+2025-09-24 17:12:45 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=50.53s, template=False, cached=False, results=10
+2025-09-24 17:22:49 - ollama_ecom.performance - INFO - optimized_processor.py:163 - Optimized query processed: duration=0.10s, template=True, cached=False, results=1
+2025-09-25 12:29:34 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=mistral:7b-instruct, duration=21.41s, method=HTTP
+2025-09-25 12:31:58 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=mistral:7b-instruct, duration=25.69s, method=HTTP
+2025-09-25 12:50:31 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=mistral:7b-instruct, duration=25.46s, method=HTTP
+2025-09-25 12:51:33 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=mistral:7b-instruct, duration=35.95s, method=HTTP
+2025-09-25 12:52:25 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=mistral:7b-instruct, duration=40.53s, method=HTTP
+2025-09-25 12:53:55 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=mistral:7b-instruct, duration=32.15s, method=HTTP
+2025-09-25 12:55:00 - ollama_ecom.performance - INFO - ollama_client.py:107 - Ollama generation: model=mistral:7b-instruct, duration=37.70s, method=HTTP

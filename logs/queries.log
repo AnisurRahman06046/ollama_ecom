@@ -1,0 +1,65 @@
+2025-09-23 21:21:49 - ollama_ecom.queries - INFO - query_processor.py:45 - Query: What is my total revenue?, Shop: 10
+2025-09-23 21:29:12 - ollama_ecom.queries - INFO - query_processor.py:45 - Query: What is my total revenue?, Shop: 10
+2025-09-23 21:34:13 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: What is my total revenue?, Shop: 10
+2025-09-23 21:36:43 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: What is my total revenue?, Shop: 10
+2025-09-23 21:45:31 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do I have?, Shop: 10
+2025-09-23 21:46:52 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many active products do I have?, Shop: 10
+2025-09-23 21:48:08 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Hi! How are you?, Shop: 10
+2025-09-23 21:57:04 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do I have?, Shop: 10
+2025-09-23 21:58:44 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do I have?, Shop: 10
+2025-09-23 21:59:58 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do I have?, Shop: 10
+2025-09-23 22:04:51 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do I have?, Shop: 10
+2025-09-23 22:05:41 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many orders do I have?, Shop: 10
+2025-09-23 22:07:47 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many orders do I have?, Shop: 10
+2025-09-23 22:09:55 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Count all my orders, Shop: 10
+2025-09-23 22:10:37 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Count all my orders, Shop: 10
+2025-09-23 22:11:29 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many total orders?, Shop: 10
+2025-09-23 22:12:32 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many orders do I have?, Shop: 10
+2025-09-23 22:13:07 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Count my orders, Shop: 10
+2025-09-23 22:13:48 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Count my products, Shop: 10
+2025-09-23 22:14:08 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Total revenue, Shop: 10
+2025-09-23 22:14:42 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do I have?, Shop: 10
+2025-09-23 22:15:49 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: how many products do i have?, Shop: 10
+2025-09-23 22:16:54 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Total customers ?, Shop: 10
+2025-09-23 22:17:58 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Total products ?, Shop: 10
+2025-09-23 22:20:38 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do i have ?, Shop: 10
+2025-09-23 22:22:01 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do i have ?, Shop: 10
+2025-09-23 22:22:30 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Count products, Shop: 10
+2025-09-23 22:34:17 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Count products, Shop: 10
+2025-09-23 22:35:32 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do I have?, Shop: 10
+2025-09-23 22:35:57 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Count my products, Shop: 10
+2025-09-23 22:36:11 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Product count, Shop: 10
+2025-09-23 22:38:50 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do i have ?, Shop: 10
+2025-09-23 22:39:31 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: provide the list of 5 products?, Shop: 10
+2025-09-23 22:46:20 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: provide the list of 5 products, Shop: 10
+2025-09-23 22:47:43 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do I have?, Shop: 10
+2025-09-23 22:48:11 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Count my orders, Shop: 10
+2025-09-23 23:24:58 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: provide the list of 5 products?, Shop: 10
+2025-09-23 23:26:14 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: How many products do i have?, Shop: 10
+2025-09-23 23:27:07 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Show me top 5 customers who spent the most money, Shop: 10
+2025-09-23 23:28:18 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Which products have been ordered more than 10 times this month?, Shop: 10
+2025-09-23 23:29:08 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Calculate average order value by month for the last 6 months, Shop: 10
+2025-09-23 23:31:30 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Find products under 50 sorted by price, Shop: 10
+2025-09-23 23:58:16 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Show me the most expensive product, Shop: 10
+2025-09-23 23:59:45 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Which category has the most products?, Shop: 10
+2025-09-24 00:14:44 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: Total customers?, Shop: 10
+2025-09-24 10:48:19 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: how many customers do i have?, Shop: 10
+2025-09-24 10:50:04 - ollama_ecom.queries - INFO - query_processor.py:47 - Query: What is the total sales today?, Shop: 10
+2025-09-24 12:16:11 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: How many products do I have?, Shop: 1
+2025-09-24 12:16:59 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: What is my total sales revenue?, Shop: 1
+2025-09-24 12:17:44 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: Show me my top 5 customers, Shop: 1
+2025-09-24 12:23:46 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: What is the total active products do i have?, Shop: 10
+2025-09-24 12:27:54 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: What is the total active products do i have?, Shop: 10
+2025-09-24 12:32:47 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: What is the total active products do I have?, Shop: 10
+2025-09-24 12:34:12 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: How many orders do I have?, Shop: 10
+2025-09-24 12:43:37 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: What is the total active products do i have?, Shop: 10
+2025-09-24 12:56:06 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: How many products do I have?, Shop: 10
+2025-09-24 12:56:57 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: How many orders do I have?, Shop: 10
+2025-09-24 12:57:48 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: What is my total revenue yesterday?, Shop: 10
+2025-09-24 12:58:38 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: How many active products do I have?, Shop: 10
+2025-09-24 13:00:09 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: How many products do I have?, Shop: 10
+2025-09-24 14:59:14 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: What are my top 3 products?, Shop: 10
+2025-09-24 16:01:01 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: how many products do i have?, Shop: 10
+2025-09-24 16:19:22 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: how many products do I have?, Shop: 10
+2025-09-24 16:20:22 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: provide me a list of 5 products, Shop: 10
+2025-09-24 16:21:22 - ollama_ecom.queries - INFO - query_processor.py:49 - Query: how many categories do I have?, Shop: 10
